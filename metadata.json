@@ -1,0 +1,6 @@
+{
+  "name": "Azam Real Estate",
+  "description": "Luxury real estate agency showcase for Azam Real Estate in DHA Phase 8, Lahore, Pakistan — residential homes, plots, and commercial properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

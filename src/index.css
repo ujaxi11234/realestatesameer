@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #111111;
+  --color-charcoal-soft: #1a1a1a;
+  --color-champagne: #c6a66b;
+  --color-champagne-dark: #a6874d;
+  --color-alabaster: #f7f7f5;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #111111;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c6a66b;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes goldOrbitSpin {
+  0% {
+    transform: rotate(0deg) scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: rotate(180deg) scale(1.04);
+    opacity: 0.95;
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+    opacity: 0.72;
+  }
+}
+
+@keyframes goldSmokeDrift {
+  0% {
+    transform: translate(-6%, 4%) scale(0.96) rotate(0deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate(6%, -5%) scale(1.08) rotate(12deg);
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate(-6%, 4%) scale(0.96) rotate(0deg);
+    opacity: 0.45;
+  }
+}
+
+.animate-gold-orbit {
+  animation: goldOrbitSpin 9s linear infinite;
+}
+
+.animate-gold-orbit-reverse {
+  animation: goldOrbitSpin 13s linear infinite reverse;
+}
+
+.animate-gold-smoke {
+  animation: goldSmokeDrift 6.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
